@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios con Vectores Numericos</title>
+    <style>
+        table td {
+            text-align: center;
+            min-width: 25px;
+        }
+      .controles {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <h3>Ejercicio con Vectores</h3>
+    <div>
+        <table>
+            <tbody>
+                <tr>
+                    <td>Dimension del arreglo:</td>
+                    <td>
+                        <select id="select-dimension-arreglo">
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                            <option value="8">8</option>
+                            <option value="9">9</option>
+                            <option value="10">10</option>
+                            <option value="15">15</option>
+                            <option value="20">20</option>
+                            <option value="25">25</option>
+                            <option value="30" selected>30</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Ingrese valor a buscar:</td>
+                    <td><input type="number" id="id-valor-busqueda" maxlength="4" size="5"></td>
+                </tr>
+                <tr>
+                    <td>Orden:</td>
+                    <td>
+                        <select id="select-orden">
+                            <option value="ASC">ASC</option>
+                            <option value="DESC">DESC</option>
+                        </select>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <br>
+    <table id="id-table-vector-numerico" border="1" cellspacing="1" cellpadding="1">
+        <thead>
+            <tr>
+                <td id="id-colspan-titulo" colspan="10">Vector numerico de N elementos</td>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>0</td><td>1</td><td>2</td><td>3</td><td>4</td>
+                <td>5</td><td>6</td><td>7</td><td>8</td><td>9</td>
+            </tr>
+            <tr>
+                <td>0</td><td>0</td><td>0</td><td>0</td><td>0</td>
+                <td>0</td><td>0</td><td>0</td><td>0</td><td>0</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="5"><button id="btn-cargar-vector">Cargar Vector</button></td>
+                <td colspan="5"><button id="btn-vaciar-vector">Vaciar Vector</button></td>
+            </tr>
+            <tr>
+                <td colspan="10">
+                    <button id="btn-presentar-vector">Presentar Vector</button>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="5"><button id="btn-ordenar-seleccion">Ordenar Selección</button></td>
+                <td colspan="5"><button id="btn-ordenar-burbuja">Ordenar Burbuja</button></td>
+            </tr>
+            <tr>
+                <td colspan="5"><button id="btn-ordenar-insercion">Ordenar Inserción</button></td>
+                <td colspan="5"><button id="btn-ordenar-fusion">Ordenar Fusión</button></td>
+            </tr>
+            <tr>
+                <td colspan="5"><button id="btn-busqueda-secuencial">Búsqueda Secuencial</button></td>
+                <td colspan="5"><button id="btn-busqueda-binaria">Búsqueda Binaria</button></td>
+            </tr>
+            <tr>
+                <td colspan="5"><button id="btn-invertir-vector">Invertir Vector</button></td>
+                <td colspan="5"><button id="btn-eliminar-duplicados">Eliminar Duplicados</button></td>
+            </tr>
+            <tr>
+                <td colspan="10">
+                    <div class="controles">
+                        Rotar:
+                        <input type="number" id="id-num-rotaciones" value="1" min="1" size="3">
+                        <input type="radio" name="direccion-rotar" id="radio-izquierda" value="IZQ" checked> Izquierda
+                        <input type="radio" name="direccion-rotar" id="radio-derecha" value="DER"> Derecha
+                        <button id="btn-rotar-vector">Rotar Vector</button>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="10">
+                    <div class="controles">
+                        Intercambiar Pos1:
+                        <input type="number" id="id-pos1" min="0" size="3">
+                        Pos2:
+                        <input type="number" id="id-pos2" min="0" size="3">
+                        <button id="btn-intercambiar">Intercambiar Elementos</button>
+                    </div>
+                </td>
+            </tr>
+        </tfoot>
+    </table>
+    <hr>
+    <table>
+        <thead>
+            <td colspan="2">Calculos con vectores </td>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Resultado:</td>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="text" id="id-txt-respuesta" size="70"></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
